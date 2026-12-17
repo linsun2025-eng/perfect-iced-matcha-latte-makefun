@@ -1,1 +1,1 @@
-print("""Whisk 2g ceremonial matcha with 30g water at 75°C until glossy. Fill a glass with 120g ice, pour in 75g cold milk and 75g fresh cream with 8g honey, then float the matcha on top. Tip: never use boiling water — it makes matcha bitter and dull.""")
+print("""Whisk 2g ceremonial matcha with 30g water at 75°C until glossy. Fill a glass with 120g ice, pour in 75g coconut milk and 75g fresh cream with 8g honey, then float the matcha on top. Tip: never use boiling water — it makes matcha bitter and dull.""")
